@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nickknapton12/tauri-settings/v2/schemas/tauri.conf.json",
+  "productName": "DevHub",
+  "version": "0.1.0",
+  "identifier": "com.devhub.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "title": "DevHub",
+    "windows": [
+      {
+        "title": "DevHub - 开发者工具箱",
+        "width": 900,
+        "height": 650,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

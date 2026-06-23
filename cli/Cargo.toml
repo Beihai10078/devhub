@@ -1,0 +1,9 @@
+[package]
+name = "devhub-cli"
+version = "0.1.0"
+edition = "2021"
+description = "DevHub 命令行版"
+
+[dependencies]
+devhub-core = { path = "../core" }
+clap = { version = "4", features = ["derive"] }
