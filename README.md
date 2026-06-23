@@ -44,5 +44,4 @@ cd desktop && npm install && npm run tauri dev
 
 ## 协议
 
-MIT
-*（内容由AI生成，仅供参考）*
+MIT License
